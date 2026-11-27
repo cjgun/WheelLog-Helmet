@@ -9,8 +9,7 @@
 ## Где что
 
 - Исходник: git на NL `/root/helmet`, копия для сборки на MiniGUN `/opt/helmet`.
-- `fw/` - прошивка (PlatformIO, Arduino-ядро 3.x через pioarduino, NimBLE-Arduino, Adafruit NeoPixel).
-- `tools/test_ble.py` - проверка шлема по BLE с MiniGUN (bleak).
+- Прошивка шлема закрытая и в репозиторий не входит (с 27.11.2026).
 - На MiniGUN всё своё в `/opt/helmet`: venv с PlatformIO 6.2 и bleak (`venv/`),
   кэш платформы (`.platformio/`), сборка `sobrat.sh`. ESPHome не задевается.
 

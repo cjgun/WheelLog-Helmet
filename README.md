@@ -169,7 +169,7 @@ ZENGGE на втором шлеме, своё питание шлема на 186
   сборка «CJ Helmet APK» → файл в Artifacts. Версии с метками `cj-*` - в
   [Releases](https://github.com/cjgun/WheelLog-Helmet/releases).
 - Ставится рядом с обычным WheelLog: свой applicationId `com.cooper.wheellog.helmet`.
-- **Прошивка:** папка [cj-helmet/fw](cj-helmet/fw), PlatformIO, платы `nano-c6` и `c3-mini`.
+- **Прошивка шлема:** закрытая, в репозиторий не входит (с 27.11.2026). Здесь - приложение и описание.
   Пароли Wi-Fi и обновления по воздуху - в `sekrety.h`, который в репозиторий не кладётся.
 
 ## Основа и лицензия
